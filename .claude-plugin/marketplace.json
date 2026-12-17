@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sprint-sdlc-marketplace",
+  "description": "AI-native SDLC plugins for Claude Code",
+  "owner": {
+    "name": "Marc Daou"
+  },
+  "plugins": [
+    {
+      "name": "sprint-sdlc",
+      "description": "AI-native SDLC loop for this app: plan (Jira Sprint 0 or a 20-buyer Founder panel) -> intent.md -> Figma design + spec.md -> front-end build tested in code and Chrome -> testreport.md -> PR + Vercel preview, with your approval between stages.",
+      "author": {
+        "name": "Marc Daou"
+      },
+      "category": "development",
+      "source": "./plugins/sprint-sdlc",
+      "homepage": "https://github.com/Marcdaou/sprint-sdlc-marketplace"
+    }
+  ]
+}

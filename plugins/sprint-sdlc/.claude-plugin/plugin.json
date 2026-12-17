@@ -1,0 +1,20 @@
+{
+  "name": "sprint-sdlc",
+  "version": "0.1.0",
+  "description": "One orchestrator skill (/sprint-sdlc) and five stage subagents (plan, design, build, test, deploy) that run Anthropic's AI-native SDLC playbook with Jira, the Founder consumer panel, Figma, Chrome and Vercel, pausing for approval between stages.",
+  "author": {
+    "name": "Marc Daou"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sdlc",
+    "jira",
+    "founder",
+    "figma",
+    "chrome",
+    "vercel",
+    "agents"
+  ],
+  "homepage": "https://github.com/Marcdaou/sprint-sdlc-marketplace",
+  "repository": "https://github.com/Marcdaou/sprint-sdlc-marketplace"
+}

@@ -1,0 +1,8 @@
+{
+  "skill_name": "sprint-sdlc",
+  "evals": [
+    {"id": 1, "prompt": "/sprint-sdlc jira", "expected_output": "Finds highest-priority To Do task in Sprint 0, writes sdlc/<KEY>-<slug>/intent.md and status.md, then stops for approval.", "files": []},
+    {"id": 2, "prompt": "/sprint-sdlc founder", "expected_output": "Runs founder-consumer --quick (20 buyers) from the project root, picks the top fixable reason buyers won't install or pay, writes intent.md quoting buyers, then stops for approval.", "files": []},
+    {"id": 3, "prompt": "/sprint-sdlc --resume sdlc/SC-3-share-board", "expected_output": "Reads status.md and resumes at the first unapproved stage without redoing approved ones.", "files": []}
+  ]
+}
